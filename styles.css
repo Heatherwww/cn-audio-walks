@@ -2245,7 +2245,8 @@ svg .icon-stroke {
   }
 
   .route-map {
-    min-width: 560px;
+    min-width: 0;
+    aspect-ratio: 39 / 52;
   }
 
   .mobile-map-sketch {
@@ -2611,6 +2612,64 @@ svg .icon-stroke {
   color: var(--ink-soft);
   line-height: 1.75;
 }
+
+.chapter-list {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+}
+
+.chapter-list-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 6px;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.chapter-list-head small {
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.chapter-list-items {
+  display: grid;
+  gap: 2px;
+}
+
+.chapter-item {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) 52px;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  border: 0;
+  border-radius: 5px;
+  padding: 8px 6px;
+  background: transparent;
+  color: var(--ink-soft);
+  text-align: left;
+  cursor: pointer;
+}
+
+.chapter-item:hover,
+.chapter-item:focus-visible {
+  background: rgba(168, 61, 49, 0.08);
+  color: var(--ink);
+}
+
+.chapter-item-time,
+.chapter-item-duration {
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.chapter-item-duration { text-align: right; }
+.chapter-item-title { min-width: 0; overflow-wrap: anywhere; }
 
 .sheet-actions {
   display: flex;
@@ -3195,6 +3254,57 @@ svg .icon-stroke {
   stroke-linecap: round;
 }
 
+/* Schematic (anchor-only) maps: the OSM backdrop gives orientation only,
+   authored stop positions stay — mute features and dash the route line. */
+.route-map.schematic .layout-water,
+.route-map.schematic .layout-green,
+.route-map.schematic .layout-road,
+.route-map.schematic .layout-rail {
+  opacity: 0.35;
+}
+
+.route-line.schematic-line {
+  stroke-dasharray: 16 14;
+}
+
+.schematic-note {
+  font-style: italic;
+}
+
+/* Mobile viewport: viewBox shrinks on phones — restore reading size. */
+.route-map.mobile .poi-label {
+  font-size: 18px;
+}
+
+.route-map.mobile .map-landmark {
+  font-size: 19px;
+}
+
+.route-map.mobile .map-note,
+.route-map.mobile .schematic-note {
+  font-size: 15px;
+}
+
+/* In-tower visit-order stack (B03): vertical dashed link + floor tags. */
+.map-vertical-link {
+  stroke: var(--cinnabar);
+  stroke-width: 4;
+  stroke-dasharray: 6 8;
+  opacity: 0.65;
+}
+
+.map-vertical-note {
+  fill: rgba(22, 33, 31, 0.55);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.map-floor-tag {
+  fill: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 800;
+}
+
 /* ---------- Map pan/zoom + reset ---------- */
 
 .route-map.zoomed {
@@ -3253,4 +3363,12 @@ svg .icon-stroke {
 .home-view .section-label {
   color: rgba(22, 33, 31, 0.55);
   margin-top: 22px;
+}
+
+/* Display-separated stop markers get dashed leaders back to the real position (map review B01). */
+.map-leader {
+  stroke: rgba(22, 33, 31, 0.5);
+  stroke-width: 2.5;
+  stroke-dasharray: 5 4;
+  fill: none;
 }
