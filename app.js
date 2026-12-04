@@ -10366,7 +10366,12 @@ function layoutIsClosed(points) {
 // Render real OSM features (already projected into the 960x680 canvas space by
 // scripts/fetch-geo-layout.mjs) in the same hand-drawn visual language.
 function renderLayoutBackdrop(route, layout) {
-  const { water = [], roads = [], rail = [], green = [] } = layout.features || {};
+  const {
+    water = [], roads = [], rail = [], green = [],
+    // DW routemap v05 optional layers (all in the same projected canvas space)
+    roadsMajor = [], walls = [], buildings = [], sites = [], labels = [], waterLines = [],
+    cliff = [], caves = [], areas = []
+  } = layout.features || {};
   const strokes = (list, className) =>
     list
       .map((points) => {
@@ -10374,11 +10379,38 @@ function renderLayoutBackdrop(route, layout) {
         return `<path class="${className}${closed ? " area" : ""}" d="${layoutPath(points, closed)}"></path>`;
       })
       .join("");
+  const shapeOf = (item) => (Array.isArray(item) ? item : item?.pts);
+  const shapes = (list, className) =>
+    list
+      .map((item) => {
+        const pts = shapeOf(item);
+        return pts?.length ? `<path class="${className}" d="${layoutPath(pts, true)}"></path>` : "";
+      })
+      .join("");
+  const streetLabels = labels
+    .filter((l) => l && l.p && l.text && !l.zoomOnly)
+    .map((l) => `<text class="layout-street-label" x="${l.p[0]}" y="${l.p[1]}">${l.text}</text>`)
+    .join("");
+  const caveMarks = caves
+    .filter((c) => c && Array.isArray(c.p))
+    .map(
+      (c) => `<g class="layout-cave"><rect x="${c.p[0] - 8}" y="${c.p[1] - 12}" width="16" height="24" rx="6"></rect><text x="${c.p[0]}" y="${c.p[1] + 4}">${c.num || ""}</text></g>`
+    )
+    .join("");
   return `
+    ${strokes(cliff, "map-cliff layout-cliff")}
+    ${shapes(areas, "layout-site")}
+    ${shapes(buildings, "layout-building")}
+    ${shapes(sites, "layout-site")}
     ${strokes(green, "map-park layout-green")}
     ${strokes(water, "map-water layout-water")}
+    ${strokes(waterLines.map((w) => w.pts || w), "map-water layout-water")}
     ${strokes(roads, "map-road layout-road")}
+    ${strokes(roadsMajor, "map-road layout-road-major")}
     ${strokes(rail, "map-road-soft layout-rail")}
+    ${strokes(walls, "layout-wall")}
+    ${caveMarks}
+    ${streetLabels}
     ${mapLabel(110, 150, `${route.theme || route.title} · ${route.start} 到 ${route.end} · ${layout.stopsXy ? "实景方位" : "示意方位"}`, "map-landmark")}
   `;
 }
@@ -12514,11 +12546,19 @@ function renderMap(route) {
   const isAnchorOnly = Boolean(layout && !layout.stopsXy);
   const isMobileMap = mapAspect() < 1;
   const points = mapPoints(route);
-  const path = routePath(points);
+  // DW routemap v05 entries carry the real walking-network path per leg;
+  // fall back to straight stop-to-stop connections when absent.
+  const routeLegs = layout?.features?.routeLegs;
+  const path =
+    Array.isArray(routeLegs) && routeLegs.length
+      ? routeLegs.map((pts) => layoutPath(pts, false)).join(" ")
+      : routePath(points);
   const view = state.mapView || { dx: 0, dy: 0, scale: 1 };
   // Display positions + tower stacks are computed before the viewBox so the
   // view can widen to include them (B03).
-  const dispPoints = spreadStopMarkers(points);
+  // Real-coordinate layouts (DW v05): keep marker spread minimal so true
+  // positions stay faithful; schematic routes keep the wider readability spread.
+  const dispPoints = spreadStopMarkers(points, layout?.stopsXy ? 26 : 48);
   const stackGroups = new Map();
   route.stops.forEach((stop, i) => {
     if (!stop.floor) return;
@@ -12696,7 +12736,7 @@ function renderMap(route) {
         </g>` : ""}
       </g>
       <text class="map-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 22)}">${route.start} → ${route.end}</text>
-      ${isAnchorOnly ? `<text class="map-note schematic-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 46)}">站点与连线为参观顺序示意 · 不能据此步行或量距 · 以现场标识为准</text>` : layout ? `<text class="map-note schematic-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 46)}">连线为参观顺序示意 · 路径与开放以现场为准</text>` : ""}
+      ${isAnchorOnly ? `<text class="map-note schematic-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 46)}">站点与连线为参观顺序示意 · 不能据此步行或量距 · 以现场标识为准</text>` : Array.isArray(layout?.features?.routeLegs) && layout.features.routeLegs.length ? `<text class="map-note schematic-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 46)}">红线按 OpenStreetMap 步行路网绘制 · 站点为候选位置待现场核验 · 开放与收费以现场为准</text>` : layout ? `<text class="map-note schematic-note" x="${Math.round(vbCX - vbW / 2 + 26)}" y="${Math.round(vbCY + vbH / 2 - 46)}">连线为参观顺序示意 · 路径与开放以现场为准</text>` : ""}
       ${view.scale > 1 ? `<g class="map-reset" role="button" tabindex="0" onclick="resetMapView()" aria-label="复位地图"><circle cx="${vbCX - vbW / 2 + 46}" cy="${vbCY - vbH / 2 + 46}" r="26"></circle><text x="${vbCX - vbW / 2 + 46}" y="${vbCY - vbH / 2 + 52}">复位</text></g>` : ""}
     </svg>
   `;
