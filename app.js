@@ -9991,6 +9991,29 @@ const routeSourceNotes = {
 
 // === EXPANSION DATA END ===
 
+// ---- 插画封面接线（v01+v02 交付，36 张）----
+// 放在 EXPANSION DATA END 之后：①不被 merge-expansion 覆盖；②扩展 IIFE 已把全部路线注入 data.cities。
+// JPEG 衍生品：web 在 images/illustrations/，小程序包内同路径 images/illustrations/。
+const ILLUSTRATION_CREDIT = "插画：GPT Image 2.5 生成 · 山河听路内容组";
+const routeCoverIds = ["yungang", "datong-city", "datong-wall", "wutai", "foguang-temple", "nanchan-temple",
+  "chengdu-tea", "chengdu-wenshu-taikoo", "guangzhou-xiguan", "guangzhou-yuexiu",
+  "chengdu-dufu", "chengdu-dujiangyan", "chengdu-jinsha", "chengdu-qingyang",
+  "daixian-ancient-city", "datong-axis", "datong-museum", "xinzhou-ancient-city",
+  "xuankong-temple", "yanmenguan-pass"];
+data.cities.flatMap((c) => c.routes)
+  .concat(topChinaCities.flatMap((c) => c.routes))
+  .concat(Object.values(additionalTopCityRoutes).flat())
+  .forEach((route) => {
+    if (routeCoverIds.includes(route.id)) {
+      route.coverImage = `images/illustrations/route-${route.id}.jpg`;
+      route.coverCredit = ILLUSTRATION_CREDIT;
+    }
+  });
+data.cities.concat(topChinaCities).forEach((city) => {
+  city.coverImage = `images/illustrations/city-${city.id}.jpg`;
+  city.coverCredit = ILLUSTRATION_CREDIT;
+});
+
 const icons = {
   map: `<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path class="icon-stroke" d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path class="icon-stroke" d="M9 3v15M15 6v15"/></svg>`,
   play: `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>`,
@@ -12823,6 +12846,7 @@ function renderHomeView() {
             const stopCount = city.routes.reduce((sum, route) => sum + route.stops.length, 0);
             return `
               <button class="city-tile" data-city="${city.id}" onclick="setCity('${city.id}')">
+                ${city.coverImage ? `<img class="city-tile-cover" src="${city.coverImage}" alt="${city.name}插画" loading="lazy">` : ""}
                 <span class="city-tile-name">${city.name}</span>
                 <span class="city-tile-meta">${cityProvinces[city.id]} · ${city.subtitle}</span>
                 <span class="city-tile-stats">${city.routes.length} 条路线 · ${stopCount} 个点位</span>
@@ -12834,6 +12858,7 @@ function renderHomeView() {
           .map(
             ({ city, route }) => `
             <button class="sight-card" data-goto="${city.id}:${route.id}" onclick="gotoRoute('${city.id}', '${route.id}')">
+              ${route.coverImage ? `<img class="sight-cover" src="${route.coverImage}" alt="${route.title}插画" loading="lazy">` : ""}
               <span class="sight-card-top">
                 <span class="sight-title">${route.title}</span>
                 <span class="sight-state">${city.name}</span>
@@ -12875,6 +12900,7 @@ function renderHomeView() {
                 const stopCount = city.routes.reduce((sum, route) => sum + route.stops.length, 0);
                 return `
                   <button class="city-tile" data-city="${city.id}" onclick="setCity('${city.id}')">
+                    ${city.coverImage ? `<img class="city-tile-cover" src="${city.coverImage}" alt="${city.name}插画" loading="lazy">` : ""}
                     <span class="city-tile-name">${city.name}</span>
                     <span class="city-tile-meta">${city.subtitle}</span>
                     <span class="city-tile-stats">${city.routes.length} 条路线 · ${stopCount} 个点位</span>
@@ -12915,6 +12941,7 @@ function renderCityView(city) {
           .map(
             (item) => `
               <button class="sight-card${item.id === state.routeId ? " active" : ""}" data-route="${item.id}" onclick="setRoute('${item.id}')">
+                ${item.coverImage ? `<img class="sight-cover" src="${item.coverImage}" alt="${item.title}插画" loading="lazy">` : ""}
                 <span class="sight-card-top">
                   <span class="sight-title">${item.title}</span>
                   <span class="sight-state">${audioDurationLabel(item)} 语音覆盖</span>

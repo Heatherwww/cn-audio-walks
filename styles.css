@@ -2437,6 +2437,16 @@ svg .icon-stroke {
   margin-top: 12px;
 }
 
+.city-tile-cover,
+.sight-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 10px;
+  background: rgba(22, 33, 31, 0.06);
+}
+
 .city-tile {
   display: grid;
   gap: 6px;
