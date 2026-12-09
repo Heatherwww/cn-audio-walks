@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:24:18.178Z",
+  "generatedAt": "2026-12-09T05:48:26.532Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "yuncheng",
   "cityName": "运城",
@@ -14,9 +14,9 @@
       "file": "guanque-tower/intro.mp3",
       "src": "audio-assets/guanque-tower/intro.mp3",
       "transcript": "guanque-tower/intro.txt",
-      "plannedSeconds": 70.15000000000002,
-      "durationSeconds": 70,
-      "sizeBytes": 842963
+      "plannedSeconds": 76.9,
+      "durationSeconds": 77,
+      "sizeBytes": 923838
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "guanque-tower/stop-01.mp3",
       "src": "audio-assets/guanque-tower/stop-01.mp3",
       "transcript": "guanque-tower/stop-01.txt",
-      "plannedSeconds": 381.29999999999995,
-      "durationSeconds": 381,
-      "sizeBytes": 4576697
+      "plannedSeconds": 372.05,
+      "durationSeconds": 372,
+      "sizeBytes": 4465728
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "guanque-tower/stop-02.mp3",
       "src": "audio-assets/guanque-tower/stop-02.mp3",
       "transcript": "guanque-tower/stop-02.txt",
-      "plannedSeconds": 367.3,
-      "durationSeconds": 367,
-      "sizeBytes": 4408677
+      "plannedSeconds": 341.8,
+      "durationSeconds": 342,
+      "sizeBytes": 4102731
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "guanque-tower/stop-03.mp3",
       "src": "audio-assets/guanque-tower/stop-03.mp3",
       "transcript": "guanque-tower/stop-03.txt",
-      "plannedSeconds": 375.8,
-      "durationSeconds": 376,
-      "sizeBytes": 4510868
+      "plannedSeconds": 347.54999999999995,
+      "durationSeconds": 348,
+      "sizeBytes": 4171694
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "guanque-tower/stop-04.mp3",
       "src": "audio-assets/guanque-tower/stop-04.mp3",
       "transcript": "guanque-tower/stop-04.txt",
-      "plannedSeconds": 385.3,
-      "durationSeconds": 385,
-      "sizeBytes": 4624657
+      "plannedSeconds": 347.04999999999995,
+      "durationSeconds": 347,
+      "sizeBytes": 4165738
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "guanque-tower/stop-05.mp3",
       "src": "audio-assets/guanque-tower/stop-05.mp3",
       "transcript": "guanque-tower/stop-05.txt",
-      "plannedSeconds": 385.0499999999999,
-      "durationSeconds": 385,
-      "sizeBytes": 4621836
+      "plannedSeconds": 343.79999999999995,
+      "durationSeconds": 344,
+      "sizeBytes": 4126868
     }
   ]
 }

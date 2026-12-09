@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:22:06.945Z",
+  "generatedAt": "2026-12-09T06:31:20.088Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "jinzhong",
   "cityName": "晋中",
@@ -14,9 +14,9 @@
       "file": "qiao-compound/intro.mp3",
       "src": "audio-assets/qiao-compound/intro.mp3",
       "transcript": "qiao-compound/intro.txt",
-      "plannedSeconds": 68.65,
-      "durationSeconds": 69,
-      "sizeBytes": 825095
+      "plannedSeconds": 68.4,
+      "durationSeconds": 68,
+      "sizeBytes": 821960
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "qiao-compound/stop-01.mp3",
       "src": "audio-assets/qiao-compound/stop-01.mp3",
       "transcript": "qiao-compound/stop-01.txt",
-      "plannedSeconds": 378.04999999999995,
-      "durationSeconds": 378,
-      "sizeBytes": 4537826
+      "plannedSeconds": 362.3,
+      "durationSeconds": 362,
+      "sizeBytes": 4348804
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "qiao-compound/stop-02.mp3",
       "src": "audio-assets/qiao-compound/stop-02.mp3",
       "transcript": "qiao-compound/stop-02.txt",
-      "plannedSeconds": 381.8,
-      "durationSeconds": 382,
-      "sizeBytes": 4582653
+      "plannedSeconds": 349.55,
+      "durationSeconds": 350,
+      "sizeBytes": 4195831
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "qiao-compound/stop-03.mp3",
       "src": "audio-assets/qiao-compound/stop-03.mp3",
       "transcript": "qiao-compound/stop-03.txt",
-      "plannedSeconds": 375.05,
-      "durationSeconds": 375,
-      "sizeBytes": 4501777
+      "plannedSeconds": 336.54999999999995,
+      "durationSeconds": 337,
+      "sizeBytes": 4039724
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "qiao-compound/stop-04.mp3",
       "src": "audio-assets/qiao-compound/stop-04.mp3",
       "transcript": "qiao-compound/stop-04.txt",
-      "plannedSeconds": 380.54999999999995,
-      "durationSeconds": 381,
-      "sizeBytes": 4567606
+      "plannedSeconds": 356.79999999999995,
+      "durationSeconds": 357,
+      "sizeBytes": 4282662
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "qiao-compound/stop-05.mp3",
       "src": "audio-assets/qiao-compound/stop-05.mp3",
       "transcript": "qiao-compound/stop-05.txt",
-      "plannedSeconds": 398.05,
-      "durationSeconds": 398,
-      "sizeBytes": 4777630
+      "plannedSeconds": 360.05000000000007,
+      "durationSeconds": 360,
+      "sizeBytes": 4321846
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:55:25.209Z",
+  "generatedAt": "2026-12-09T06:40:05.099Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "taiyuan",
   "cityName": "太原",
@@ -14,9 +14,9 @@
       "file": "shanxi-museum/intro.mp3",
       "src": "audio-assets/shanxi-museum/intro.mp3",
       "transcript": "shanxi-museum/intro.txt",
-      "plannedSeconds": 69.9,
+      "plannedSeconds": 70.15000000000002,
       "durationSeconds": 70,
-      "sizeBytes": 839828
+      "sizeBytes": 842963
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "shanxi-museum/stop-01.mp3",
       "src": "audio-assets/shanxi-museum/stop-01.mp3",
       "transcript": "shanxi-museum/stop-01.txt",
-      "plannedSeconds": 380.29999999999995,
-      "durationSeconds": 380,
-      "sizeBytes": 4564785
+      "plannedSeconds": 342.3,
+      "durationSeconds": 342,
+      "sizeBytes": 4108687
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "shanxi-museum/stop-02.mp3",
       "src": "audio-assets/shanxi-museum/stop-02.mp3",
       "transcript": "shanxi-museum/stop-02.txt",
-      "plannedSeconds": 378.04999999999995,
-      "durationSeconds": 378,
-      "sizeBytes": 4537826
+      "plannedSeconds": 361.5499999999999,
+      "durationSeconds": 362,
+      "sizeBytes": 4339714
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "shanxi-museum/stop-03.mp3",
       "src": "audio-assets/shanxi-museum/stop-03.mp3",
       "transcript": "shanxi-museum/stop-03.txt",
-      "plannedSeconds": 397.8,
-      "durationSeconds": 398,
-      "sizeBytes": 4774809
+      "plannedSeconds": 369.04999999999995,
+      "durationSeconds": 369,
+      "sizeBytes": 4429679
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "shanxi-museum/stop-04.mp3",
       "src": "audio-assets/shanxi-museum/stop-04.mp3",
       "transcript": "shanxi-museum/stop-04.txt",
-      "plannedSeconds": 375.0499999999999,
-      "durationSeconds": 375,
-      "sizeBytes": 4501777
+      "plannedSeconds": 343.54999999999995,
+      "durationSeconds": 344,
+      "sizeBytes": 4123733
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "shanxi-museum/stop-05.mp3",
       "src": "audio-assets/shanxi-museum/stop-05.mp3",
       "transcript": "shanxi-museum/stop-05.txt",
-      "plannedSeconds": 393.79999999999995,
-      "durationSeconds": 394,
-      "sizeBytes": 4726848
+      "plannedSeconds": 358.79999999999995,
+      "durationSeconds": 359,
+      "sizeBytes": 4306799
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:07:46.805Z",
+  "generatedAt": "2026-12-09T05:22:54.657Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chengdu",
   "cityName": "成都",
@@ -25,9 +25,9 @@
       "file": "chengdu-dujiangyan/stop-01.mp3",
       "src": "audio-assets/chengdu-dujiangyan/stop-01.mp3",
       "transcript": "chengdu-dujiangyan/stop-01.txt",
-      "plannedSeconds": 376.5499999999999,
-      "durationSeconds": 377,
-      "sizeBytes": 4519645
+      "plannedSeconds": 363.05,
+      "durationSeconds": 363,
+      "sizeBytes": 4357895
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "chengdu-dujiangyan/stop-02.mp3",
       "src": "audio-assets/chengdu-dujiangyan/stop-02.mp3",
       "transcript": "chengdu-dujiangyan/stop-02.txt",
-      "plannedSeconds": 373.29999999999995,
-      "durationSeconds": 373,
-      "sizeBytes": 4480775
+      "plannedSeconds": 352.29999999999995,
+      "durationSeconds": 352,
+      "sizeBytes": 4228746
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "chengdu-dujiangyan/stop-03.mp3",
       "src": "audio-assets/chengdu-dujiangyan/stop-03.mp3",
       "transcript": "chengdu-dujiangyan/stop-03.txt",
-      "plannedSeconds": 370.7999999999999,
-      "durationSeconds": 371,
-      "sizeBytes": 4450682
+      "plannedSeconds": 355.29999999999995,
+      "durationSeconds": 355,
+      "sizeBytes": 4264795
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "chengdu-dujiangyan/stop-04.mp3",
       "src": "audio-assets/chengdu-dujiangyan/stop-04.mp3",
       "transcript": "chengdu-dujiangyan/stop-04.txt",
-      "plannedSeconds": 371.29999999999995,
-      "durationSeconds": 371,
-      "sizeBytes": 4456638
+      "plannedSeconds": 345.54999999999995,
+      "durationSeconds": 346,
+      "sizeBytes": 4147870
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "chengdu-dujiangyan/stop-05.mp3",
       "src": "audio-assets/chengdu-dujiangyan/stop-05.mp3",
       "transcript": "chengdu-dujiangyan/stop-05.txt",
-      "plannedSeconds": 381.79999999999995,
-      "durationSeconds": 382,
-      "sizeBytes": 4582653
+      "plannedSeconds": 349.05,
+      "durationSeconds": 349,
+      "sizeBytes": 4189875
     }
   ]
 }

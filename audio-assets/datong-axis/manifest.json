@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T10:45:08.299Z",
+  "generatedAt": "2026-12-09T05:38:41.375Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "datong",
   "cityName": "大同",
@@ -14,9 +14,9 @@
       "file": "datong-axis/intro.mp3",
       "src": "audio-assets/datong-axis/intro.mp3",
       "transcript": "datong-axis/intro.txt",
-      "plannedSeconds": 69.4,
-      "durationSeconds": 69,
-      "sizeBytes": 833872
+      "plannedSeconds": 71.65,
+      "durationSeconds": 72,
+      "sizeBytes": 860830
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "datong-axis/stop-01.mp3",
       "src": "audio-assets/datong-axis/stop-01.mp3",
       "transcript": "datong-axis/stop-01.txt",
-      "plannedSeconds": 373.54999999999995,
-      "durationSeconds": 374,
-      "sizeBytes": 4483596
+      "plannedSeconds": 360.05,
+      "durationSeconds": 360,
+      "sizeBytes": 4321846
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "datong-axis/stop-02.mp3",
       "src": "audio-assets/datong-axis/stop-02.mp3",
       "transcript": "datong-axis/stop-02.txt",
-      "plannedSeconds": 368.8,
-      "durationSeconds": 369,
-      "sizeBytes": 4426858
+      "plannedSeconds": 336.2999999999999,
+      "durationSeconds": 336,
+      "sizeBytes": 4036589
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "datong-axis/stop-03.mp3",
       "src": "audio-assets/datong-axis/stop-03.mp3",
       "transcript": "datong-axis/stop-03.txt",
-      "plannedSeconds": 366.29999999999995,
-      "durationSeconds": 366,
-      "sizeBytes": 4396765
+      "plannedSeconds": 326.29999999999995,
+      "durationSeconds": 326,
+      "sizeBytes": 3916844
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "datong-axis/stop-04.mp3",
       "src": "audio-assets/datong-axis/stop-04.mp3",
       "transcript": "datong-axis/stop-04.txt",
-      "plannedSeconds": 388.8,
-      "durationSeconds": 389,
-      "sizeBytes": 4666662
+      "plannedSeconds": 341.8,
+      "durationSeconds": 342,
+      "sizeBytes": 4102731
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "datong-axis/stop-05.mp3",
       "src": "audio-assets/datong-axis/stop-05.mp3",
       "transcript": "datong-axis/stop-05.txt",
-      "plannedSeconds": 383.04999999999995,
-      "durationSeconds": 383,
-      "sizeBytes": 4597699
+      "plannedSeconds": 339.04999999999995,
+      "durationSeconds": 339,
+      "sizeBytes": 4069817
     }
   ]
 }

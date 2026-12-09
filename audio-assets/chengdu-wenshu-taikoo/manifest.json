@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:07:04.967Z",
+  "generatedAt": "2026-12-09T05:28:42.356Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "chengdu",
   "cityName": "成都",
@@ -25,9 +25,9 @@
       "file": "chengdu-wenshu-taikoo/stop-01.mp3",
       "src": "audio-assets/chengdu-wenshu-taikoo/stop-01.mp3",
       "transcript": "chengdu-wenshu-taikoo/stop-01.txt",
-      "plannedSeconds": 375.79999999999995,
-      "durationSeconds": 376,
-      "sizeBytes": 4510868
+      "plannedSeconds": 354.04999999999995,
+      "durationSeconds": 354,
+      "sizeBytes": 4249748
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "chengdu-wenshu-taikoo/stop-02.mp3",
       "src": "audio-assets/chengdu-wenshu-taikoo/stop-02.mp3",
       "transcript": "chengdu-wenshu-taikoo/stop-02.txt",
-      "plannedSeconds": 365.04999999999995,
-      "durationSeconds": 365,
-      "sizeBytes": 4381719
+      "plannedSeconds": 349.54999999999995,
+      "durationSeconds": 350,
+      "sizeBytes": 4195831
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "chengdu-wenshu-taikoo/stop-03.mp3",
       "src": "audio-assets/chengdu-wenshu-taikoo/stop-03.mp3",
       "transcript": "chengdu-wenshu-taikoo/stop-03.txt",
-      "plannedSeconds": 360.8,
-      "durationSeconds": 361,
-      "sizeBytes": 4330623
+      "plannedSeconds": 344.79999999999995,
+      "durationSeconds": 345,
+      "sizeBytes": 4138780
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "chengdu-wenshu-taikoo/stop-04.mp3",
       "src": "audio-assets/chengdu-wenshu-taikoo/stop-04.mp3",
       "transcript": "chengdu-wenshu-taikoo/stop-04.txt",
-      "plannedSeconds": 365.05,
-      "durationSeconds": 365,
-      "sizeBytes": 4381719
+      "plannedSeconds": 347.8,
+      "durationSeconds": 348,
+      "sizeBytes": 4174829
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "chengdu-wenshu-taikoo/stop-05.mp3",
       "src": "audio-assets/chengdu-wenshu-taikoo/stop-05.mp3",
       "transcript": "chengdu-wenshu-taikoo/stop-05.txt",
-      "plannedSeconds": 374.54999999999995,
-      "durationSeconds": 375,
-      "sizeBytes": 4495822
+      "plannedSeconds": 363.29999999999995,
+      "durationSeconds": 363,
+      "sizeBytes": 4360716
     }
   ]
 }

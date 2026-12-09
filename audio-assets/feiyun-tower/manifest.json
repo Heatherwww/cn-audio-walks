@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:30:29.375Z",
+  "generatedAt": "2026-12-09T05:38:22.485Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "yuncheng",
   "cityName": "运城",
@@ -14,9 +14,9 @@
       "file": "feiyun-tower/intro.mp3",
       "src": "audio-assets/feiyun-tower/intro.mp3",
       "transcript": "feiyun-tower/intro.txt",
-      "plannedSeconds": 75.15,
-      "durationSeconds": 75,
-      "sizeBytes": 902835
+      "plannedSeconds": 81.65000000000002,
+      "durationSeconds": 82,
+      "sizeBytes": 980889
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "feiyun-tower/stop-01.mp3",
       "src": "audio-assets/feiyun-tower/stop-01.mp3",
       "transcript": "feiyun-tower/stop-01.txt",
-      "plannedSeconds": 369.04999999999995,
-      "durationSeconds": 369,
-      "sizeBytes": 4429679
+      "plannedSeconds": 357.55,
+      "durationSeconds": 358,
+      "sizeBytes": 4291753
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "feiyun-tower/stop-02.mp3",
       "src": "audio-assets/feiyun-tower/stop-02.mp3",
       "transcript": "feiyun-tower/stop-02.txt",
-      "plannedSeconds": 387.29999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4648795
+      "plannedSeconds": 352.04999999999995,
+      "durationSeconds": 352,
+      "sizeBytes": 4225611
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "feiyun-tower/stop-03.mp3",
       "src": "audio-assets/feiyun-tower/stop-03.mp3",
       "transcript": "feiyun-tower/stop-03.txt",
-      "plannedSeconds": 386.54999999999995,
-      "durationSeconds": 387,
-      "sizeBytes": 4639704
+      "plannedSeconds": 339.04999999999995,
+      "durationSeconds": 339,
+      "sizeBytes": 4069817
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "feiyun-tower/stop-04.mp3",
       "src": "audio-assets/feiyun-tower/stop-04.mp3",
       "transcript": "feiyun-tower/stop-04.txt",
-      "plannedSeconds": 366.29999999999995,
-      "durationSeconds": 366,
-      "sizeBytes": 4396765
+      "plannedSeconds": 333.04999999999995,
+      "durationSeconds": 333,
+      "sizeBytes": 3997719
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "feiyun-tower/stop-05.mp3",
       "src": "audio-assets/feiyun-tower/stop-05.mp3",
       "transcript": "feiyun-tower/stop-05.txt",
-      "plannedSeconds": 385.2999999999999,
-      "durationSeconds": 385,
-      "sizeBytes": 4624657
+      "plannedSeconds": 349.29999999999995,
+      "durationSeconds": 349,
+      "sizeBytes": 4192697
     }
   ]
 }

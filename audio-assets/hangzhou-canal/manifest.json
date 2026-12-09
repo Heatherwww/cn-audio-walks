@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:18:32.354Z",
+  "generatedAt": "2026-12-09T05:58:55.912Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "hangzhou",
   "cityName": "杭州",
@@ -25,20 +25,20 @@
       "file": "hangzhou-canal/stop-01.mp3",
       "src": "audio-assets/hangzhou-canal/stop-01.mp3",
       "transcript": "hangzhou-canal/stop-01.txt",
-      "plannedSeconds": 368.55,
-      "durationSeconds": 369,
-      "sizeBytes": 4423724
+      "plannedSeconds": 351.04999999999995,
+      "durationSeconds": 351,
+      "sizeBytes": 4213699
     },
     {
       "kind": "stop",
       "stopIndex": 1,
-      "label": "杭州 · 拱宸桥运河街区线 · 第 2 站 · 桥中央回望",
+      "label": "杭州 · 拱宸桥运河街区线 · 第 2 站 · 桥头回望",
       "file": "hangzhou-canal/stop-02.mp3",
       "src": "audio-assets/hangzhou-canal/stop-02.mp3",
       "transcript": "hangzhou-canal/stop-02.txt",
-      "plannedSeconds": 370.55,
-      "durationSeconds": 371,
-      "sizeBytes": 4447861
+      "plannedSeconds": 360.3,
+      "durationSeconds": 360,
+      "sizeBytes": 4324667
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "hangzhou-canal/stop-03.mp3",
       "src": "audio-assets/hangzhou-canal/stop-03.mp3",
       "transcript": "hangzhou-canal/stop-03.txt",
-      "plannedSeconds": 369.79999999999995,
-      "durationSeconds": 370,
-      "sizeBytes": 4438770
+      "plannedSeconds": 347.54999999999995,
+      "durationSeconds": 348,
+      "sizeBytes": 4171694
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "hangzhou-canal/stop-04.mp3",
       "src": "audio-assets/hangzhou-canal/stop-04.mp3",
       "transcript": "hangzhou-canal/stop-04.txt",
-      "plannedSeconds": 370.55000000000007,
-      "durationSeconds": 371,
-      "sizeBytes": 4447861
+      "plannedSeconds": 348.05,
+      "durationSeconds": 348,
+      "sizeBytes": 4177650
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "hangzhou-canal/stop-05.mp3",
       "src": "audio-assets/hangzhou-canal/stop-05.mp3",
       "transcript": "hangzhou-canal/stop-05.txt",
-      "plannedSeconds": 369.0499999999999,
-      "durationSeconds": 369,
-      "sizeBytes": 4429679
+      "plannedSeconds": 341.79999999999995,
+      "durationSeconds": 342,
+      "sizeBytes": 4102731
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T12:38:49.587Z",
+  "generatedAt": "2026-12-09T06:22:36.638Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "nanjing",
   "cityName": "南京",
@@ -14,9 +14,9 @@
       "file": "nanjing-wall/intro.mp3",
       "src": "audio-assets/nanjing-wall/intro.mp3",
       "transcript": "nanjing-wall/intro.txt",
-      "plannedSeconds": 67.4,
-      "durationSeconds": 67,
-      "sizeBytes": 810048
+      "plannedSeconds": 79.4,
+      "durationSeconds": 79,
+      "sizeBytes": 953931
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "nanjing-wall/stop-01.mp3",
       "src": "audio-assets/nanjing-wall/stop-01.mp3",
       "transcript": "nanjing-wall/stop-01.txt",
-      "plannedSeconds": 392.8,
-      "durationSeconds": 393,
-      "sizeBytes": 4714623
+      "plannedSeconds": 362.79999999999995,
+      "durationSeconds": 363,
+      "sizeBytes": 4354760
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "nanjing-wall/stop-02.mp3",
       "src": "audio-assets/nanjing-wall/stop-02.mp3",
       "transcript": "nanjing-wall/stop-02.txt",
-      "plannedSeconds": 375.55000000000007,
-      "durationSeconds": 376,
-      "sizeBytes": 4507733
+      "plannedSeconds": 332.05,
+      "durationSeconds": 332,
+      "sizeBytes": 3985807
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "nanjing-wall/stop-03.mp3",
       "src": "audio-assets/nanjing-wall/stop-03.mp3",
       "transcript": "nanjing-wall/stop-03.txt",
-      "plannedSeconds": 381.29999999999995,
-      "durationSeconds": 381,
-      "sizeBytes": 4576697
+      "plannedSeconds": 350.29999999999995,
+      "durationSeconds": 350,
+      "sizeBytes": 4204608
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "nanjing-wall/stop-04.mp3",
       "src": "audio-assets/nanjing-wall/stop-04.mp3",
       "transcript": "nanjing-wall/stop-04.txt",
-      "plannedSeconds": 366.55,
-      "durationSeconds": 367,
-      "sizeBytes": 4399586
+      "plannedSeconds": 341.55,
+      "durationSeconds": 342,
+      "sizeBytes": 4099596
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "nanjing-wall/stop-05.mp3",
       "src": "audio-assets/nanjing-wall/stop-05.mp3",
       "transcript": "nanjing-wall/stop-05.txt",
-      "plannedSeconds": 399.30000000000007,
-      "durationSeconds": 399,
-      "sizeBytes": 4792677
+      "plannedSeconds": 350.80000000000007,
+      "durationSeconds": 351,
+      "sizeBytes": 4210878
     }
   ]
 }

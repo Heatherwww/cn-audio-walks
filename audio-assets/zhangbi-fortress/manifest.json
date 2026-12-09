@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:34:01.630Z",
+  "generatedAt": "2026-12-09T07:19:30.077Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "jinzhong",
   "cityName": "晋中",
@@ -14,9 +14,9 @@
       "file": "zhangbi-fortress/intro.mp3",
       "src": "audio-assets/zhangbi-fortress/intro.mp3",
       "transcript": "zhangbi-fortress/intro.txt",
-      "plannedSeconds": 68.9,
+      "plannedSeconds": 68.65,
       "durationSeconds": 69,
-      "sizeBytes": 827916
+      "sizeBytes": 825095
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "zhangbi-fortress/stop-01.mp3",
       "src": "audio-assets/zhangbi-fortress/stop-01.mp3",
       "transcript": "zhangbi-fortress/stop-01.txt",
-      "plannedSeconds": 386.29999999999995,
-      "durationSeconds": 386,
-      "sizeBytes": 4636883
+      "plannedSeconds": 371.5499999999999,
+      "durationSeconds": 372,
+      "sizeBytes": 4459773
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "zhangbi-fortress/stop-02.mp3",
       "src": "audio-assets/zhangbi-fortress/stop-02.mp3",
       "transcript": "zhangbi-fortress/stop-02.txt",
-      "plannedSeconds": 388.29999999999995,
-      "durationSeconds": 388,
-      "sizeBytes": 4660706
+      "plannedSeconds": 345.54999999999995,
+      "durationSeconds": 346,
+      "sizeBytes": 4147870
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "zhangbi-fortress/stop-03.mp3",
       "src": "audio-assets/zhangbi-fortress/stop-03.mp3",
       "transcript": "zhangbi-fortress/stop-03.txt",
-      "plannedSeconds": 374.79999999999995,
-      "durationSeconds": 375,
-      "sizeBytes": 4498643
+      "plannedSeconds": 338.8,
+      "durationSeconds": 339,
+      "sizeBytes": 4066682
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "zhangbi-fortress/stop-04.mp3",
       "src": "audio-assets/zhangbi-fortress/stop-04.mp3",
       "transcript": "zhangbi-fortress/stop-04.txt",
-      "plannedSeconds": 380.8,
-      "durationSeconds": 381,
-      "sizeBytes": 4570741
+      "plannedSeconds": 349.05,
+      "durationSeconds": 349,
+      "sizeBytes": 4189875
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "zhangbi-fortress/stop-05.mp3",
       "src": "audio-assets/zhangbi-fortress/stop-05.mp3",
       "transcript": "zhangbi-fortress/stop-05.txt",
-      "plannedSeconds": 383.79999999999995,
-      "durationSeconds": 384,
-      "sizeBytes": 4606790
+      "plannedSeconds": 348.29999999999995,
+      "durationSeconds": 348,
+      "sizeBytes": 4180785
     }
   ]
 }

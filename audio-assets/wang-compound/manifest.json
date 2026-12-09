@@ -1,6 +1,6 @@
 {
   "version": "20260824-v01",
-  "generatedAt": "2026-09-04T11:27:55.067Z",
+  "generatedAt": "2026-12-09T06:56:15.003Z",
   "voice": "zh-CN-YunxiNeural",
   "cityId": "jinzhong",
   "cityName": "晋中",
@@ -14,9 +14,9 @@
       "file": "wang-compound/intro.mp3",
       "src": "audio-assets/wang-compound/intro.mp3",
       "transcript": "wang-compound/intro.txt",
-      "plannedSeconds": 69.65,
-      "durationSeconds": 70,
-      "sizeBytes": 837007
+      "plannedSeconds": 69.15,
+      "durationSeconds": 69,
+      "sizeBytes": 831051
     },
     {
       "kind": "stop",
@@ -25,9 +25,9 @@
       "file": "wang-compound/stop-01.mp3",
       "src": "audio-assets/wang-compound/stop-01.mp3",
       "transcript": "wang-compound/stop-01.txt",
-      "plannedSeconds": 400.55000000000007,
-      "durationSeconds": 401,
-      "sizeBytes": 4807724
+      "plannedSeconds": 361.04999999999995,
+      "durationSeconds": 361,
+      "sizeBytes": 4333758
     },
     {
       "kind": "stop",
@@ -36,9 +36,9 @@
       "file": "wang-compound/stop-02.mp3",
       "src": "audio-assets/wang-compound/stop-02.mp3",
       "transcript": "wang-compound/stop-02.txt",
-      "plannedSeconds": 377.04999999999995,
-      "durationSeconds": 377,
-      "sizeBytes": 4525601
+      "plannedSeconds": 338.29999999999995,
+      "durationSeconds": 338,
+      "sizeBytes": 4060726
     },
     {
       "kind": "stop",
@@ -47,9 +47,9 @@
       "file": "wang-compound/stop-03.mp3",
       "src": "audio-assets/wang-compound/stop-03.mp3",
       "transcript": "wang-compound/stop-03.txt",
-      "plannedSeconds": 377.29999999999995,
-      "durationSeconds": 377,
-      "sizeBytes": 4528736
+      "plannedSeconds": 339.0499999999999,
+      "durationSeconds": 339,
+      "sizeBytes": 4069817
     },
     {
       "kind": "stop",
@@ -58,9 +58,9 @@
       "file": "wang-compound/stop-04.mp3",
       "src": "audio-assets/wang-compound/stop-04.mp3",
       "transcript": "wang-compound/stop-04.txt",
-      "plannedSeconds": 383.8,
-      "durationSeconds": 384,
-      "sizeBytes": 4606790
+      "plannedSeconds": 345.55,
+      "durationSeconds": 346,
+      "sizeBytes": 4147870
     },
     {
       "kind": "stop",
@@ -69,9 +69,9 @@
       "file": "wang-compound/stop-05.mp3",
       "src": "audio-assets/wang-compound/stop-05.mp3",
       "transcript": "wang-compound/stop-05.txt",
-      "plannedSeconds": 387.05,
-      "durationSeconds": 387,
-      "sizeBytes": 4645660
+      "plannedSeconds": 347.05,
+      "durationSeconds": 347,
+      "sizeBytes": 4165738
     }
   ]
 }
