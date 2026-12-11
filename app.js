@@ -9995,19 +9995,13 @@ const routeSourceNotes = {
 // 放在 EXPANSION DATA END 之后：①不被 merge-expansion 覆盖；②扩展 IIFE 已把全部路线注入 data.cities。
 // JPEG 衍生品：web 在 images/illustrations/，小程序包内同路径 images/illustrations/。
 const ILLUSTRATION_CREDIT = "插画：GPT Image 2.5 生成 · 山河听路内容组";
-const routeCoverIds = ["yungang", "datong-city", "datong-wall", "wutai", "foguang-temple", "nanchan-temple",
-  "chengdu-tea", "chengdu-wenshu-taikoo", "guangzhou-xiguan", "guangzhou-yuexiu",
-  "chengdu-dufu", "chengdu-dujiangyan", "chengdu-jinsha", "chengdu-qingyang",
-  "daixian-ancient-city", "datong-axis", "datong-museum", "xinzhou-ancient-city",
-  "xuankong-temple", "yanmenguan-pass"];
+// DW 插画已全量 112 张（96 路线 + 16 城市，v01-v08，2026-12-08 齐）。全部路线统一赋封面。
 data.cities.flatMap((c) => c.routes)
   .concat(topChinaCities.flatMap((c) => c.routes))
   .concat(Object.values(additionalTopCityRoutes).flat())
   .forEach((route) => {
-    if (routeCoverIds.includes(route.id)) {
-      route.coverImage = `images/illustrations/route-${route.id}.jpg`;
-      route.coverCredit = ILLUSTRATION_CREDIT;
-    }
+    route.coverImage = `images/illustrations/route-${route.id}.jpg`;
+    route.coverCredit = ILLUSTRATION_CREDIT;
   });
 data.cities.concat(topChinaCities).forEach((city) => {
   city.coverImage = `images/illustrations/city-${city.id}.jpg`;
@@ -10097,6 +10091,7 @@ const state = {
   musicTrack: 0,
   routeTourMode: false,
   stopImages: null,
+  stationIllustrations: null,
   routeLayouts: null,
   mapView: { dx: 0, dy: 0, scale: 1 },
   routeTourCompleted: false,
@@ -10336,6 +10331,14 @@ function loadAudioAssetManifest() {
       render();
     })
     .catch(() => {});
+  fetch("data/station-illustrations.json", { cache: "no-cache" })
+    .then((response) => (response.ok ? response.json() : null))
+    .then((illustrations) => {
+      if (!illustrations) return;
+      state.stationIllustrations = illustrations;
+      render();
+    })
+    .catch(() => {});
   fetch("data/route-layout.json", { cache: "no-cache" })
     .then((response) => (response.ok ? response.json() : null))
     .then((layouts) => {
@@ -10347,6 +10350,10 @@ function loadAudioAssetManifest() {
 }
 
 function stopImageFor(route, index) {
+  const illustration = state.stationIllustrations?.[`${route.id}/${index}`];
+  if (illustration?.file) {
+    return { src: resolveAudioSrc(illustration.file), credit: `${illustration.name || "插画"} · GPT Image 2.5 手绘插画`, isIllustration: true };
+  }
   const entry = state.stopImages?.[`${route.id}/${index}`];
   if (!entry?.file) return null;
   return { src: resolveAudioSrc(entry.file), credit: entry.name || "" };
@@ -10884,10 +10891,23 @@ function cleanupAudioElement() {
 // The GitHub Pages mirror stays under the 1 GB site limit by streaming MP3s
 // from jsDelivr (which reads the mirror repo directly). Other hosts serve
 // same-origin files.
-function resolveAudioSrc(src) {
+// jsDelivr's @main branch cache can hold stale 403s for individual files;
+// on error we walk the same mirror chain as the miniprogram before falling back.
+const AUDIO_MIRRORS = [
+  "https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/",
+  "https://fastly.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/",
+  "https://testingcf.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/",
+  "https://raw.githubusercontent.com/Heatherwww/cn-audio-walks/main/",
+];
+
+function audioCdnEnabled() {
   const hostname = typeof window !== "undefined" && window.location ? window.location.hostname : "";
-  if (hostname === "heatherwww.github.io") {
-    return `https://cdn.jsdelivr.net/gh/Heatherwww/cn-audio-walks@main/${src}`;
+  return hostname === "heatherwww.github.io";
+}
+
+function resolveAudioSrc(src, mirrorIndex) {
+  if (audioCdnEnabled()) {
+    return AUDIO_MIRRORS[Math.min(mirrorIndex || 0, AUDIO_MIRRORS.length - 1)] + src;
   }
   return src;
 }
@@ -10901,7 +10921,7 @@ function playAudioAsset(asset, options) {
   clearVoiceTimers();
   cleanupAudioElement();
 
-  const audio = new AudioCtor(resolveAudioSrc(asset.src));
+  const audio = new AudioCtor(resolveAudioSrc(asset.src, options.mirrorIndex));
   state.audioElement = audio;
   state.audioAsset = asset;
   state.audioSourceMode = "asset";
@@ -10930,7 +10950,17 @@ function playAudioAsset(asset, options) {
     if (isIntro) finishIntroPlayback(routeId, stopIndex);
     else finishStopPlayback(routeId, stopIndex);
   });
+  const retryWithMirror = () => {
+    const nextIndex = (options.mirrorIndex || 0) + 1;
+    if (audioCdnEnabled() && nextIndex < AUDIO_MIRRORS.length) {
+      cleanupAudioElement();
+      playAudioAsset(asset, { ...options, mirrorIndex: nextIndex });
+      return true;
+    }
+    return false;
+  };
   audio.addEventListener?.("error", () => {
+    if (retryWithMirror()) return;
     const fallback = options.fallback;
     cleanupAudioElement();
     if (typeof fallback === "function") fallback();
@@ -10950,6 +10980,7 @@ function playAudioAsset(asset, options) {
   const playAttempt = audio.play?.();
   if (playAttempt?.catch) {
     playAttempt.catch(() => {
+      if (retryWithMirror()) return;
       const fallback = options.fallback;
       cleanupAudioElement();
       if (typeof fallback === "function") fallback();
@@ -11520,7 +11551,7 @@ function setPlaybackRate(rate) {
 function ensureMusicElement() {
   const cityIndex = Math.max(0, data.cities.findIndex((city) => city.id === state.cityId));
   const track = (cityIndex % 6) + 1;
-  const src = resolveAudioSrc(`audio-assets/ambient/${track}.mp3`);
+  const src = resolveAudioSrc(`audio-assets/ambient/${track}.mp3`, state.musicMirrorIndex);
   if (state.musicElement) {
     if (state.musicTrack !== track) {
       state.musicElement.src = src;
@@ -11535,6 +11566,14 @@ function ensureMusicElement() {
   music.loop = true;
   music.volume = 0.12;
   music.preload = "auto";
+  music.addEventListener?.("error", () => {
+    const nextIndex = (state.musicMirrorIndex || 0) + 1;
+    if (audioCdnEnabled() && nextIndex < AUDIO_MIRRORS.length) {
+      state.musicMirrorIndex = nextIndex;
+      music.src = resolveAudioSrc(`audio-assets/ambient/${track}.mp3`, nextIndex);
+      music.load?.();
+    }
+  });
   state.musicElement = music;
   state.musicTrack = track;
   return music;
@@ -13148,7 +13187,7 @@ function renderStopSheet(route, stop) {
         <div class="stop-index">第 ${state.stopIndex + 1} 站 / ${route.stops.length} · 本点语音 ${stopAudioDurationLabel(route, state.stopIndex)}</div>
         <h3>${stop.title}</h3>
       </div>
-      ${photo ? `<figure class="stop-photo"><img src="${photo.src}" alt="${stop.title}实景" loading="lazy" onerror="this.closest('.stop-photo').remove()"><figcaption>${stop.title} · 影像资料${photo.credit ? `（${photo.credit}）` : ""}</figcaption></figure>` : ""}
+      ${photo ? `<figure class="stop-photo"><img src="${photo.src}" alt="${stop.title}${photo.isIllustration ? "手绘插画" : "实景"}" loading="lazy" onerror="this.closest('.stop-photo').remove()"><figcaption>${stop.title} · ${photo.isIllustration ? "手绘插画（站点试点）" : "影像资料"}${photo.credit && !photo.isIllustration ? `（${photo.credit}）` : ""}</figcaption></figure>` : ""}
       <dl class="sheet-facts">
         <div><dt>现在站位</dt><dd>${stop.location}</dd></div>
         <div><dt>朝向提示</dt><dd>${stop.cue}</dd></div>
