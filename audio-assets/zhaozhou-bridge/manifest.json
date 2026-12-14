@@ -1,0 +1,77 @@
+{
+  "version": "20260824-v01",
+  "generatedAt": "2026-12-14T04:47:13.060Z",
+  "voice": "zh-CN-YunxiNeural",
+  "cityId": "shijiazhuang",
+  "cityName": "石家庄",
+  "routeId": "zhaozhou-bridge",
+  "routeTitle": "赵州桥千年石拱线",
+  "assets": [
+    {
+      "kind": "intro",
+      "stopIndex": null,
+      "label": "石家庄 · 赵州桥千年石拱线 · 路线开场",
+      "file": "zhaozhou-bridge/intro.mp3",
+      "src": "audio-assets/zhaozhou-bridge/intro.mp3",
+      "transcript": "zhaozhou-bridge/intro.txt",
+      "plannedSeconds": 66.15,
+      "durationSeconds": 66,
+      "sizeBytes": 795002
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 0,
+      "label": "石家庄 · 赵州桥千年石拱线 · 第 1 站 · 桥头北端",
+      "file": "zhaozhou-bridge/stop-01.mp3",
+      "src": "audio-assets/zhaozhou-bridge/stop-01.mp3",
+      "transcript": "zhaozhou-bridge/stop-01.txt",
+      "plannedSeconds": 361.05,
+      "durationSeconds": 361,
+      "sizeBytes": 4333758
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 1,
+      "label": "石家庄 · 赵州桥千年石拱线 · 第 2 站 · 桥面",
+      "file": "zhaozhou-bridge/stop-02.mp3",
+      "src": "audio-assets/zhaozhou-bridge/stop-02.mp3",
+      "transcript": "zhaozhou-bridge/stop-02.txt",
+      "plannedSeconds": 354.8,
+      "durationSeconds": 355,
+      "sizeBytes": 4258839
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 2,
+      "label": "石家庄 · 赵州桥千年石拱线 · 第 3 站 · 栏板龙雕",
+      "file": "zhaozhou-bridge/stop-03.mp3",
+      "src": "audio-assets/zhaozhou-bridge/stop-03.mp3",
+      "transcript": "zhaozhou-bridge/stop-03.txt",
+      "plannedSeconds": 364.55,
+      "durationSeconds": 365,
+      "sizeBytes": 4375763
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 3,
+      "label": "石家庄 · 赵州桥千年石拱线 · 第 4 站 · 南岸看拱",
+      "file": "zhaozhou-bridge/stop-04.mp3",
+      "src": "audio-assets/zhaozhou-bridge/stop-04.mp3",
+      "transcript": "zhaozhou-bridge/stop-04.txt",
+      "plannedSeconds": 358.05,
+      "durationSeconds": 358,
+      "sizeBytes": 4297709
+    },
+    {
+      "kind": "stop",
+      "stopIndex": 4,
+      "label": "石家庄 · 赵州桥千年石拱线 · 第 5 站 · 桥南展馆",
+      "file": "zhaozhou-bridge/stop-05.mp3",
+      "src": "audio-assets/zhaozhou-bridge/stop-05.mp3",
+      "transcript": "zhaozhou-bridge/stop-05.txt",
+      "plannedSeconds": 356.55000000000007,
+      "durationSeconds": 357,
+      "sizeBytes": 4279841
+    }
+  ]
+}

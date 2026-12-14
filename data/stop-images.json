@@ -3332,5 +3332,164 @@
   "match": "stop",
   "artist": "Gisling",
   "license": "CC BY-SA 3.0"
+ },
+ "longxing-temple/0": {
+  "file": "images/stops/longxing-temple/0.webp",
+  "name": "Longxing Temple 1.jpg"
+ },
+ "longxing-temple/1": {
+  "file": "images/stops/longxing-temple/1.webp",
+  "name": "Longxing Temple, Zhengding 2.jpg"
+ },
+ "longxing-temple/2": {
+  "file": "images/stops/longxing-temple/2.webp",
+  "name": "正定隆兴寺摩尼殿倒坐观音像2026.3.jpg"
+ },
+ "longxing-temple/3": {
+  "file": "images/stops/longxing-temple/3.webp",
+  "name": "Zhengding Longxing Si 2013.08.31 16-08-01.jpg"
+ },
+ "longxing-temple/4": {
+  "file": "images/stops/longxing-temple/4.webp",
+  "name": "隆兴寺千手观音 - panoramio.jpg"
+ },
+ "zhaozhou-bridge/0": {
+  "file": "images/stops/zhaozhou-bridge/0.webp",
+  "name": "Anji Bridge, Zhao County, 2020-09-06 01.jpg"
+ },
+ "zhaozhou-bridge/1": {
+  "file": "images/stops/zhaozhou-bridge/1.webp",
+  "name": "Anji Bridge, Zhao County, 2020-09-06 02.jpg"
+ },
+ "zhaozhou-bridge/2": {
+  "file": "images/stops/zhaozhou-bridge/2.webp",
+  "name": "Anji Bridge, Zhao County, 2020-09-06 05.jpg"
+ },
+ "zhaozhou-bridge/3": {
+  "file": "images/stops/zhaozhou-bridge/3.webp",
+  "name": "Anji Bridge, Zhao County, 2020-09-06 01.jpg"
+ },
+ "zhaozhou-bridge/4": {
+  "file": "images/stops/zhaozhou-bridge/4.webp",
+  "name": "Anji Bridge, Zhao County, 2020-09-06 08.jpg"
+ },
+ "hebei-museum/0": {
+  "file": "images/stops/hebei-museum/0.webp",
+  "name": "Liberation_Square,_Shijiazhuang.jpg",
+  "match": "city",
+  "artist": "E2568",
+  "license": "CC0"
+ },
+ "hebei-museum/1": {
+  "file": "images/stops/hebei-museum/1.webp",
+  "name": "ChangXingongdeng.jpg",
+  "match": "stop",
+  "artist": "User Refrain on zh.wikipedia",
+  "license": "CC BY 1.0"
+ },
+ "hebei-museum/2": {
+  "file": "images/stops/hebei-museum/2.webp",
+  "name": "长信宫灯正面照.jpg",
+  "match": "stop",
+  "artist": "Wjjksjzs",
+  "license": "CC BY 3.0"
+ },
+ "hebei-museum/3": {
+  "file": "images/stops/hebei-museum/3.webp",
+  "name": "Liberation_Square,_Shijiazhuang.jpg",
+  "match": "city",
+  "artist": "E2568",
+  "license": "CC0"
+ },
+ "hebei-museum/4": {
+  "file": "images/stops/hebei-museum/4.webp",
+  "name": "Liberation_Square,_Shijiazhuang.jpg",
+  "match": "city",
+  "artist": "E2568",
+  "license": "CC0"
+ },
+ "pilu-temple/0": {
+  "file": "images/stops/pilu-temple/0.webp",
+  "name": "水陆画 segment showing guan yu 石家庄毗卢寺水陆画.jpg",
+  "match": "route",
+  "artist": "Unknown artist",
+  "license": "Public domain"
+ },
+ "pilu-temple/1": {
+  "file": "images/stops/pilu-temple/1.webp",
+  "name": "水陆画 segment showing guan yu 石家庄毗卢寺水陆画.jpg",
+  "match": "route",
+  "artist": "Unknown artist",
+  "license": "Public domain"
+ },
+ "pilu-temple/2": {
+  "file": "images/stops/pilu-temple/2.webp",
+  "name": "水陆画 segment showing guan yu 石家庄毗卢寺水陆画.jpg",
+  "match": "route",
+  "artist": "Unknown artist",
+  "license": "Public domain"
+ },
+ "pilu-temple/3": {
+  "file": "images/stops/pilu-temple/3.webp",
+  "name": "水陆画 segment showing guan yu 石家庄毗卢寺水陆画.jpg",
+  "match": "route",
+  "artist": "Unknown artist",
+  "license": "Public domain"
+ },
+ "pilu-temple/4": {
+  "file": "images/stops/pilu-temple/4.webp",
+  "name": "水陆画 segment showing guan yu 石家庄毗卢寺水陆画.jpg",
+  "match": "route",
+  "artist": "Unknown artist",
+  "license": "Public domain"
+ },
+ "zhengding-towers/0": {
+  "file": "images/stops/zhengding-towers/0.webp",
+  "name": "Zhengding_Lingxiao_Pagoda_3.jpg",
+  "match": "stop",
+  "artist": "User:Zeus1234",
+  "license": "CC BY-SA 3.0"
+ },
+ "zhengding-towers/1": {
+  "file": "images/stops/zhengding-towers/1.webp",
+  "name": "Zhengding Kaiyuan Temple 6.jpg"
+ },
+ "zhengding-towers/2": {
+  "file": "images/stops/zhengding-towers/2.webp",
+  "name": "Linji_monastery02.JPG",
+  "match": "stop",
+  "artist": "Photo by and (c)2007 David Chen",
+  "license": "CC BY 3.0"
+ },
+ "zhengding-towers/3": {
+  "file": "images/stops/zhengding-towers/3.webp",
+  "name": "Zhengding_Guanghui_Si_Hua_Ta_2013.08.31_14-24-02.jpg",
+  "match": "stop",
+  "artist": "Zhangzhugang",
+  "license": "CC BY-SA 4.0"
+ },
+ "zhengding-towers/4": {
+  "file": "images/stops/zhengding-towers/4.webp",
+  "name": "South Gate of Zhengding City Wall 1.jpg"
+ },
+ "cangyan-bridge/0": {
+  "file": "images/stops/cangyan-bridge/0.webp",
+  "name": "Qiaolou Hall 1.jpg"
+ },
+ "cangyan-bridge/1": {
+  "file": "images/stops/cangyan-bridge/1.webp",
+  "name": "Qiaolou Hall 2.jpg"
+ },
+ "cangyan-bridge/2": {
+  "file": "images/stops/cangyan-bridge/2.webp",
+  "name": "苍岩山桥楼殿.jpg"
+ },
+ "cangyan-bridge/3": {
+  "file": "images/stops/cangyan-bridge/3.webp",
+  "name": "Qiaolou Hall 3.jpg"
+ },
+ "cangyan-bridge/4": {
+  "file": "images/stops/cangyan-bridge/4.webp",
+  "name": "Qiaolou Hall 4.jpg"
  }
 }

@@ -3873,7 +3873,247 @@
         "label": "广州 · 石室到沿江西路线 · 路线开场",
         "voice": "zh-CN-YunxiNeural"
       }
+    },
+    "longxing-temple": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/longxing-temple/stop-01.mp3",
+          "durationSeconds": 363,
+          "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 1 站 · 天王殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/longxing-temple/stop-02.mp3",
+          "durationSeconds": 380,
+          "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 2 站 · 摩尼殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/longxing-temple/stop-03.mp3",
+          "durationSeconds": 367,
+          "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 3 站 · 摩尼殿内·倒坐观音",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/longxing-temple/stop-04.mp3",
+          "durationSeconds": 357,
+          "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 4 站 · 转轮藏阁",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/longxing-temple/stop-05.mp3",
+          "durationSeconds": 381,
+          "label": "石家庄 · 隆兴寺宋构彩塑线 · 第 5 站 · 大悲阁·千手观音",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/longxing-temple/intro.mp3",
+        "durationSeconds": 69,
+        "label": "石家庄 · 隆兴寺宋构彩塑线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "zhaozhou-bridge": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/zhaozhou-bridge/stop-01.mp3",
+          "durationSeconds": 361,
+          "label": "石家庄 · 赵州桥千年石拱线 · 第 1 站 · 桥头北端",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/zhaozhou-bridge/stop-02.mp3",
+          "durationSeconds": 355,
+          "label": "石家庄 · 赵州桥千年石拱线 · 第 2 站 · 桥面",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/zhaozhou-bridge/stop-03.mp3",
+          "durationSeconds": 365,
+          "label": "石家庄 · 赵州桥千年石拱线 · 第 3 站 · 栏板龙雕",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/zhaozhou-bridge/stop-04.mp3",
+          "durationSeconds": 358,
+          "label": "石家庄 · 赵州桥千年石拱线 · 第 4 站 · 南岸看拱",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/zhaozhou-bridge/stop-05.mp3",
+          "durationSeconds": 357,
+          "label": "石家庄 · 赵州桥千年石拱线 · 第 5 站 · 桥南展馆",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/zhaozhou-bridge/intro.mp3",
+        "durationSeconds": 66,
+        "label": "石家庄 · 赵州桥千年石拱线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "hebei-museum": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/hebei-museum/stop-01.mp3",
+          "durationSeconds": 365,
+          "label": "石家庄 · 河北博物院两个中山国线 · 第 1 站 · 南门序厅",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/hebei-museum/stop-02.mp3",
+          "durationSeconds": 378,
+          "label": "石家庄 · 河北博物院两个中山国线 · 第 2 站 · 满城汉墓·金缕玉衣",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/hebei-museum/stop-03.mp3",
+          "durationSeconds": 357,
+          "label": "石家庄 · 河北博物院两个中山国线 · 第 3 站 · 长信宫灯",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/hebei-museum/stop-04.mp3",
+          "durationSeconds": 372,
+          "label": "石家庄 · 河北博物院两个中山国线 · 第 4 站 · 古中山国·王厝大鼎与四龙四凤",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/hebei-museum/stop-05.mp3",
+          "durationSeconds": 383,
+          "label": "石家庄 · 河北博物院两个中山国线 · 第 5 站 · 曲阳石雕·散乐浮雕",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/hebei-museum/intro.mp3",
+        "durationSeconds": 71,
+        "label": "石家庄 · 河北博物院两个中山国线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "pilu-temple": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/pilu-temple/stop-01.mp3",
+          "durationSeconds": 365,
+          "label": "石家庄 · 毗卢寺水陆壁画线 · 第 1 站 · 山门前院",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/pilu-temple/stop-02.mp3",
+          "durationSeconds": 356,
+          "label": "石家庄 · 毗卢寺水陆壁画线 · 第 2 站 · 前殿释迦殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/pilu-temple/stop-03.mp3",
+          "durationSeconds": 353,
+          "label": "石家庄 · 毗卢寺水陆壁画线 · 第 3 站 · 毗卢殿外",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/pilu-temple/stop-04.mp3",
+          "durationSeconds": 380,
+          "label": "石家庄 · 毗卢寺水陆壁画线 · 第 4 站 · 毗卢殿壁画",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/pilu-temple/stop-05.mp3",
+          "durationSeconds": 374,
+          "label": "石家庄 · 毗卢寺水陆壁画线 · 第 5 站 · 毗卢殿后檐",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/pilu-temple/intro.mp3",
+        "durationSeconds": 69,
+        "label": "石家庄 · 毗卢寺水陆壁画线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "zhengding-towers": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/zhengding-towers/stop-01.mp3",
+          "durationSeconds": 369,
+          "label": "石家庄 · 正定四塔古城线 · 第 1 站 · 天宁寺凌霄塔",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/zhengding-towers/stop-02.mp3",
+          "durationSeconds": 379,
+          "label": "石家庄 · 正定四塔古城线 · 第 2 站 · 开元寺须弥塔与钟楼",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/zhengding-towers/stop-03.mp3",
+          "durationSeconds": 365,
+          "label": "石家庄 · 正定四塔古城线 · 第 3 站 · 临济寺澄灵塔",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/zhengding-towers/stop-04.mp3",
+          "durationSeconds": 375,
+          "label": "石家庄 · 正定四塔古城线 · 第 4 站 · 广惠寺华塔",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/zhengding-towers/stop-05.mp3",
+          "durationSeconds": 378,
+          "label": "石家庄 · 正定四塔古城线 · 第 5 站 · 南城门长乐门",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/zhengding-towers/intro.mp3",
+        "durationSeconds": 70,
+        "label": "石家庄 · 正定四塔古城线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
+    },
+    "cangyan-bridge": {
+      "stops": {
+        "0": {
+          "src": "audio-assets/cangyan-bridge/stop-01.mp3",
+          "durationSeconds": 362,
+          "label": "石家庄 · 苍岩山桥楼殿线 · 第 1 站 · 福庆寺山门",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "1": {
+          "src": "audio-assets/cangyan-bridge/stop-02.mp3",
+          "durationSeconds": 343,
+          "label": "石家庄 · 苍岩山桥楼殿线 · 第 2 站 · 一线天蹬道",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "2": {
+          "src": "audio-assets/cangyan-bridge/stop-03.mp3",
+          "durationSeconds": 363,
+          "label": "石家庄 · 苍岩山桥楼殿线 · 第 3 站 · 仰望桥楼殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "3": {
+          "src": "audio-assets/cangyan-bridge/stop-04.mp3",
+          "durationSeconds": 361,
+          "label": "石家庄 · 苍岩山桥楼殿线 · 第 4 站 · 登临桥楼殿",
+          "voice": "zh-CN-YunxiNeural"
+        },
+        "4": {
+          "src": "audio-assets/cangyan-bridge/stop-05.mp3",
+          "durationSeconds": 355,
+          "label": "石家庄 · 苍岩山桥楼殿线 · 第 5 站 · 公主祠",
+          "voice": "zh-CN-YunxiNeural"
+        }
+      },
+      "intro": {
+        "src": "audio-assets/cangyan-bridge/intro.mp3",
+        "durationSeconds": 67,
+        "label": "石家庄 · 苍岩山桥楼殿线 · 路线开场",
+        "voice": "zh-CN-YunxiNeural"
+      }
     }
   },
-  "updatedAt": "2026-12-09T07:24:50.762Z"
+  "updatedAt": "2026-12-14T05:10:47.545Z"
 }
